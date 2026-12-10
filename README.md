@@ -1,6 +1,6 @@
-# Meu Fichário — distribuição oficial
+# Rarideck — distribuição oficial
 
-Repositório **só de distribuição** do app Meu Fichário, da **Zahzion Studio**.
+Repositório **só de distribuição** do app Rarideck, da **Zahzion Studio**.
 Aqui ficam a página oficial de download e os APKs publicados em *Releases*.
 **Não** contém código-fonte, chaves de assinatura nem segredos — nunca commitar isso aqui.
 
@@ -8,8 +8,8 @@ Aqui ficam a página oficial de download e os APKs publicados em *Releases*.
 
 - Página oficial: `__URL_PAGINA__` (Cloudflare Pages)
 - APK mais recente: aba **Releases** deste repositório
-  (`MeuFichario-vX.YZ.apk`, sempre com a versão no nome)
-- Versão atual: **__VERSAO__** · SHA-256: `__SHA256__`
+  (`Rarideck-vX.YZ.apk`, sempre com a versão no nome)
+- Versão atual: **1.67** · SHA-256: `e8f20d0855fd307008d4c2e99b4a8f53473dfd799eec4b5875b5769df07b729d`
 
 ## Instalar (Android)
 
@@ -20,7 +20,7 @@ Aqui ficam a página oficial de download e os APKs publicados em *Releases*.
 
 ## Sobre o app
 
-Escaneie suas cartas, monte seu fichário, veja valores estimados,
+Escaneie suas cartas, monte seu deck, veja valores estimados,
 carta em 3D com brilho, amigos, ranking e onde comprar.
 Gratuito e sem anúncios. Android 8.0+.
 

@@ -1,4 +1,27 @@
-# Meu Fichário — histórico de versões
+# Rarideck — histórico de versões
+
+## 1.58 — 10 de dezembro de 2026
+Novo visual profissional: temas refinados, hierarquia e estados mais claros.
+SHA-256: `01e79e9d95c5b32ab8067f37a2d8ad865c57e416914aa1f4d119d178dd822672`
+
+## 1.57 — 10 de dezembro de 2026
+Estabilidade, segurança de dados, sync, rede e scanner mais confiáveis.
+SHA-256: `44386aa932b129685b03241dc844e5e4acc05b4f73b3e2d3f16bb785074b988d`
+
+## 1.56 — 10 de dezembro de 2026
+Amigo oficial sugerido e adicionar pelo perfil no Ranking.
+SHA-256: `fb78feb9255df37897ce51ec9d9aeb3a2127da80c54fc0459f60d0bd4b47129e`
+
+## 1.55 — 10 de dezembro de 2026
+Novo nome e nova cara: o app agora é **Rarideck** (antes Meu Fichário).
+Mesma conta, mesma coleção e atualização por cima, sem desinstalar.
+Favoritas na grade agora têm moldura dourada (estrela só no detalhe).
+SHA-256: `072868f245e844d0da1d2eee8e38237dab0aadd7b7548c2b1f089a6059e3c3d6`
+
+
+## 1.54 — 9 de dezembro de 2026
+Estrela de favorito proporcional e ícones de grade alinhados.
+SHA-256: `7f61d3f9518de1d48b2787f1cc93898b92786b60dec27562c0630d592504ab52`
 
 ## 1.53 — 9 de dezembro de 2026
 Nova identidade visual da Zahzion Studio e do Meu Fichário, com avatares redesenhados.

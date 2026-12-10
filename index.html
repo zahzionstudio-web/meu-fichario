@@ -3,12 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meu Fichário — Zahzion Studio</title>
-<meta name="description" content="Escaneie suas cartas, monte seu fichário, veja valores estimados e compartilhe com amigos. App gratuito da Zahzion Studio, sem anúncios.">
-<meta property="og:title" content="Meu Fichário — Zahzion Studio">
-<meta property="og:description" content="Seu fichário de cartas no bolso: scanner, valores, 3D com brilho e amigos. Grátis e sem anúncios.">
+<title>Rarideck — app para escanear cartas colecionáveis e ver valores</title>
+<meta name="description" content="Baixe o Rarideck, app gratuito para Android: escaneie cartas colecionáveis, monte seu deck, veja o valor estimado da coleção e compartilhe com amigos. Sem anúncios.">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="Rarideck, Meu Fichário, cartas colecionáveis, scanner de cartas, valor da coleção">
+<link rel="canonical" href="https://meu-fichario.pages.dev/">
+<meta property="og:title" content="Rarideck — app para escanear cartas colecionáveis e ver valores">
+<meta property="og:description" content="Seu deck de cartas no bolso: scanner, valores estimados, 3D com brilho e amigos. Grátis e sem anúncios.">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/meu-fichario-m6.svg" type="image/svg+xml">
+<meta property="og:url" content="https://meu-fichario.pages.dev/">
+<meta property="og:site_name" content="Rarideck">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://meu-fichario.pages.dev/assets/rarideck.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rarideck — app para escanear cartas colecionáveis e ver valores">
+<meta name="twitter:description" content="Escaneie cartas, monte seu deck e veja o valor estimado da coleção. App gratuito para Android, sem anúncios.">
+<meta name="twitter:image" content="https://meu-fichario.pages.dev/assets/rarideck.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Rarideck","alternateName":"Meu Fichário","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","description":"App gratuito para escanear cartas colecionáveis, montar seu deck e ver o valor estimado da coleção.","url":"https://meu-fichario.pages.dev/","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Organization","name":"Zahzion Studio"}}
+</script>
+<link rel="icon" href="assets/rarideck.svg" type="image/svg+xml">
 <style>
 :root{--azul:#17457E;--azul-escuro:#0E2A5C;--grafite:#23272F;--dourado:#F2B33D;--fundo:#F4F7FB;--cartao:#fff;--texto:#1B2432;--muted:#5A6B82;--borda:#D9E3F0}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55}
@@ -43,24 +57,25 @@ a{color:var(--azul)}
 </header>
 <main>
   <div class="hero">
-    <img class="logo" src="assets/meu-fichario-m6.svg" alt="Logo do Meu Fichário">
-    <h1>Meu Fichário</h1>
-    <p class="lema">Escaneie suas cartas, monte seu fichário, veja quanto a coleção vale e mostre pros amigos — direto do celular, grátis e sem anúncios.</p>
+    <img class="logo" src="assets/rarideck.svg" alt="Logo do Rarideck">
+    <h1>Rarideck</h1>
+    <p class="lema">Escaneie suas cartas, monte seu deck, veja quanto a coleção vale e mostre pros amigos — direto do celular, grátis e sem anúncios.</p>
+    <p class="meta">O Rarideck é o novo nome do app antes chamado Meu Fichário — mesma conta, mesma coleção, atualização por cima.</p>
     <!-- CONFIGURÁVEL: troque o href pelo link oficial do APK (GitHub Releases) a cada versão.
          Use o script atualizar-versao.py para não esquecer nenhum campo. -->
-    <a class="baixar" id="btn-download">Download em breve</a>
-    <p class="meta">Versão <span id="versao">1.53</span> · <span id="tamanho">20,8 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
+    <a class="baixar" id="btn-download" href="https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.67/Rarideck-v1.67.apk">⬇ Baixar para Android</a>
+    <p class="meta">Versão <span id="versao">1.67</span> · <span id="tamanho">20,9 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
   </div>
 
   <section>
     <h2>O que o app faz</h2>
     <div class="recursos">
-      <div class="recurso"><b>Scanner de cartas</b><br>Aponte a câmera e a carta entra no fichário, com nome, número e variante reconhecidos.</div>
+      <div class="recurso"><b>Scanner de cartas</b><br>Aponte a câmera e a carta entra na coleção, com nome, número e variante reconhecidos.</div>
       <div class="recurso"><b>Valores estimados</b><br>Preços internacionais convertidos para real, com o total estimado da sua coleção.</div>
       <div class="recurso"><b>Carta em 3D</b><br>Incline o celular e veja o brilho holo/reverse como na carta de verdade. Puxe pro lado e passe o bolinho.</div>
-      <div class="recurso"><b>Amigos e ranking</b><br>Veja o fichário dos amigos, curta coleções e compare no ranking.</div>
+      <div class="recurso"><b>Amigos e ranking</b><br>Veja a coleção dos amigos, curta coleções e compare no ranking.</div>
       <div class="recurso"><b>Onde comprar</b><br>Preços de produtos registrados pela comunidade em lojas físicas da sua região.</div>
-      <div class="recurso"><b>Backup e nuvem</b><br>Entre com o Google para sincronizar, ou exporte um backup do seu fichário.</div>
+      <div class="recurso"><b>Backup e nuvem</b><br>Entre com o Google para sincronizar, ou exporte um backup da sua coleção.</div>
     </div>
   </section>
 
@@ -68,16 +83,16 @@ a{color:var(--azul)}
     <h2>Como instalar</h2>
     <ol>
       <li>Toque em <b>Baixar para Android</b> nesta página.</li>
-      <li>Abra o arquivo baixado (<code>MeuFichario-v<span class="versao-txt">1.53</span>.apk</code>).</li>
+      <li>Abra o arquivo baixado (<code>Rarideck-v<span class="versao-txt">1.67</span>.apk</code>).</li>
       <li>Se o Android pedir, permita <b>instalar apps do navegador</b> (Configurações → Apps → Acesso especial → Instalar apps desconhecidos). Isso é normal para apps fora da Play Store.</li>
       <li>Toque em <b>Instalar</b>. Para atualizar depois, é só instalar a versão nova por cima — sua coleção e seu login ficam.</li>
     </ol>
-    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">eea3266a9945e94988c522b21d9cb067f5a1e126c93d0c4f4d12604c35a807e3</code></p>
+    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">e8f20d0855fd307008d4c2e99b4a8f53473dfd799eec4b5875b5769df07b729d</code></p>
   </section>
 
   <section>
     <h2>Novidades desta versão</h2>
-    <p id="notas">Nova identidade visual da Zahzion Studio e do Meu Fichário, com avatares redesenhados.</p>
+    <p id="notas">Molduras de avatar/logo corrigidas, reverse mais escuro e metálico, detalhe sem scroll, bolinho 3D volta na carta atual, Suporte/Sobre completos, barra da Coleção enxuta e novo tema Retrô Pixel (Claro e Escuro seguem).</p>
     <p><a href="CHANGELOG.md">Histórico de versões</a></p>
   </section>
 
@@ -89,20 +104,20 @@ a{color:var(--azul)}
 
   <section class="aviso">
     <h2>Aviso importante</h2>
-    <p>O Meu Fichário é um <b>app de fã, feito por colecionador</b>, sem afiliação, patrocínio ou endosso da Nintendo, The Pokémon Company ou Creatures Inc. Pokémon e os nomes/imagens das cartas pertencem aos seus respectivos donos. Valores mostrados são estimativas de mercado internacional, sem garantia de preço de venda no Brasil.</p>
+    <p>O Rarideck é um <b>app de fã, feito por colecionador</b>, sem afiliação, patrocínio ou endosso da Nintendo, The Pokémon Company ou Creatures Inc. Pokémon e os nomes/imagens das cartas pertencem aos seus respectivos donos. Valores mostrados são estimativas de mercado internacional, sem garantia de preço de venda no Brasil.</p>
   </section>
 </main>
 <footer>
-  <img src="assets/zahzion-z1.svg" alt=""> © 2026 Zahzion Studio · Meu Fichário
+  <img src="assets/zahzion-z1.svg" alt=""> © 2026 Zahzion Studio · Rarideck
 </footer>
 <script>
 // ===== CONFIG DA VERSÃO (atualizar a cada release — ver ROTEIRO_ATUALIZACAO.md) =====
 const CONFIG = {
-  versao: "1.53",
-  apkUrl: "__APK_URL__",
-  tamanho: "20,8 MB",
-  sha256: "eea3266a9945e94988c522b21d9cb067f5a1e126c93d0c4f4d12604c35a807e3",
-  notas: "Nova identidade visual da Zahzion Studio e do Meu Fichário, com avatares redesenhados."
+  versao: "1.67",
+  apkUrl: "https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.67/Rarideck-v1.67.apk",
+  tamanho: "20,9 MB",
+  sha256: "e8f20d0855fd307008d4c2e99b4a8f53473dfd799eec4b5875b5769df07b729d",
+  notas: "Molduras de avatar/logo corrigidas, reverse mais escuro e metálico, detalhe sem scroll, bolinho 3D volta na carta atual, Suporte/Sobre completos, barra da Coleção enxuta e novo tema Retrô Pixel (Claro e Escuro seguem)."
 };
 document.getElementById("versao").textContent = CONFIG.versao;
 document.getElementById("tamanho").textContent = CONFIG.tamanho;
