@@ -1,0 +1,10 @@
+# Nunca versionar segredos nem binários soltos neste repo de distribuição
+*.jks
+*.keystore
+*.properties
+.env*
+*secret*
+*senha*
+*.apk
+*.idsig
+__pycache__/

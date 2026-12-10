@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu Fichário — Zahzion Studio</title>
+<meta name="description" content="Escaneie suas cartas, monte seu fichário, veja valores estimados e compartilhe com amigos. App gratuito da Zahzion Studio, sem anúncios.">
+<meta property="og:title" content="Meu Fichário — Zahzion Studio">
+<meta property="og:description" content="Seu fichário de cartas no bolso: scanner, valores, 3D com brilho e amigos. Grátis e sem anúncios.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/meu-fichario-m6.svg" type="image/svg+xml">
+<style>
+:root{--azul:#17457E;--azul-escuro:#0E2A5C;--grafite:#23272F;--dourado:#F2B33D;--fundo:#F4F7FB;--cartao:#fff;--texto:#1B2432;--muted:#5A6B82;--borda:#D9E3F0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55}
+header{background:linear-gradient(135deg,var(--azul-escuro),var(--azul));color:#fff;padding:14px 20px;display:flex;align-items:center;gap:12px}
+header img{width:34px;height:34px;background:#fff;border-radius:8px;padding:4px}
+header .studio{font-weight:700;letter-spacing:.04em}header .tag{opacity:.8;font-size:.85rem}
+main{max-width:880px;margin:0 auto;padding:28px 20px 48px}
+.hero{text-align:center;padding:28px 12px 8px}.hero img.logo{width:132px;height:132px}
+h1{font-size:2.4rem;margin:.35em 0 .15em;color:var(--azul-escuro)}
+.lema{font-size:1.12rem;color:var(--muted);max-width:620px;margin:0 auto}
+.baixar{display:inline-block;margin:26px 0 8px;background:var(--dourado);color:var(--grafite);font-weight:800;font-size:1.1rem;padding:15px 34px;border-radius:14px;text-decoration:none;box-shadow:0 6px 18px rgba(242,179,61,.45)}
+.baixar:hover{filter:brightness(1.05)}
+.meta{color:var(--muted);font-size:.92rem}
+section{background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:22px 24px;margin:20px 0}
+h2{color:var(--azul-escuro);margin-top:0;font-size:1.3rem}
+.recursos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.recurso{border:1px solid var(--borda);border-radius:12px;padding:14px 16px}
+.recurso b{color:var(--azul)}
+ol li,ul li{margin:.45em 0}
+code{word-break:break-all;background:var(--fundo);padding:2px 6px;border-radius:6px;font-size:.85rem}
+.aviso{border-left:5px solid var(--dourado);background:#FFF8E8}
+footer{text-align:center;color:var(--muted);padding:24px 16px 36px;font-size:.9rem}
+footer img{width:26px;height:26px;vertical-align:middle}
+a{color:var(--azul)}
+@media(prefers-color-scheme:dark){:root{--fundo:#141922;--cartao:#1E2531;--texto:#EAF0F8;--muted:#A7B6CC;--borda:#33415A}h1,h2{color:#DCE8F7}.aviso{background:#2A2416}code{background:#141922}}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/zahzion-z1.svg" alt="Logo Zahzion Studio">
+  <div><div class="studio">ZAHZION STUDIO</div><div class="tag">apps e jogos feitos com carinho</div></div>
+</header>
+<main>
+  <div class="hero">
+    <img class="logo" src="assets/meu-fichario-m6.svg" alt="Logo do Meu Fichário">
+    <h1>Meu Fichário</h1>
+    <p class="lema">Escaneie suas cartas, monte seu fichário, veja quanto a coleção vale e mostre pros amigos — direto do celular, grátis e sem anúncios.</p>
+    <!-- CONFIGURÁVEL: troque o href pelo link oficial do APK (GitHub Releases) a cada versão.
+         Use o script atualizar-versao.py para não esquecer nenhum campo. -->
+    <a class="baixar" id="btn-download">Download em breve</a>
+    <p class="meta">Versão <span id="versao">1.53</span> · <span id="tamanho">20,8 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
+  </div>
+
+  <section>
+    <h2>O que o app faz</h2>
+    <div class="recursos">
+      <div class="recurso"><b>Scanner de cartas</b><br>Aponte a câmera e a carta entra no fichário, com nome, número e variante reconhecidos.</div>
+      <div class="recurso"><b>Valores estimados</b><br>Preços internacionais convertidos para real, com o total estimado da sua coleção.</div>
+      <div class="recurso"><b>Carta em 3D</b><br>Incline o celular e veja o brilho holo/reverse como na carta de verdade. Puxe pro lado e passe o bolinho.</div>
+      <div class="recurso"><b>Amigos e ranking</b><br>Veja o fichário dos amigos, curta coleções e compare no ranking.</div>
+      <div class="recurso"><b>Onde comprar</b><br>Preços de produtos registrados pela comunidade em lojas físicas da sua região.</div>
+      <div class="recurso"><b>Backup e nuvem</b><br>Entre com o Google para sincronizar, ou exporte um backup do seu fichário.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como instalar</h2>
+    <ol>
+      <li>Toque em <b>Baixar para Android</b> nesta página.</li>
+      <li>Abra o arquivo baixado (<code>MeuFichario-v<span class="versao-txt">1.53</span>.apk</code>).</li>
+      <li>Se o Android pedir, permita <b>instalar apps do navegador</b> (Configurações → Apps → Acesso especial → Instalar apps desconhecidos). Isso é normal para apps fora da Play Store.</li>
+      <li>Toque em <b>Instalar</b>. Para atualizar depois, é só instalar a versão nova por cima — sua coleção e seu login ficam.</li>
+    </ol>
+    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">eea3266a9945e94988c522b21d9cb067f5a1e126c93d0c4f4d12604c35a807e3</code></p>
+  </section>
+
+  <section>
+    <h2>Novidades desta versão</h2>
+    <p id="notas">Nova identidade visual da Zahzion Studio e do Meu Fichário, com avatares redesenhados.</p>
+    <p><a href="CHANGELOG.md">Histórico de versões</a></p>
+  </section>
+
+  <section>
+    <h2>Privacidade e suporte</h2>
+    <p>Sem login, sua coleção fica só no seu celular. A foto do scan é lida no próprio aparelho e não é enviada para servidor. E-mail e aniversário nunca aparecem para outros usuários. Leia a <a href="privacidade.html">política de privacidade</a>.</p>
+    <p>Suporte, bugs e sugestões: <a href="mailto:zahzionstudio@gmail.com">zahzionstudio@gmail.com</a></p>
+  </section>
+
+  <section class="aviso">
+    <h2>Aviso importante</h2>
+    <p>O Meu Fichário é um <b>app de fã, feito por colecionador</b>, sem afiliação, patrocínio ou endosso da Nintendo, The Pokémon Company ou Creatures Inc. Pokémon e os nomes/imagens das cartas pertencem aos seus respectivos donos. Valores mostrados são estimativas de mercado internacional, sem garantia de preço de venda no Brasil.</p>
+  </section>
+</main>
+<footer>
+  <img src="assets/zahzion-z1.svg" alt=""> © 2026 Zahzion Studio · Meu Fichário
+</footer>
+<script>
+// ===== CONFIG DA VERSÃO (atualizar a cada release — ver ROTEIRO_ATUALIZACAO.md) =====
+const CONFIG = {
+  versao: "1.53",
+  apkUrl: "__APK_URL__",
+  tamanho: "20,8 MB",
+  sha256: "eea3266a9945e94988c522b21d9cb067f5a1e126c93d0c4f4d12604c35a807e3",
+  notas: "Nova identidade visual da Zahzion Studio e do Meu Fichário, com avatares redesenhados."
+};
+document.getElementById("versao").textContent = CONFIG.versao;
+document.getElementById("tamanho").textContent = CONFIG.tamanho;
+document.getElementById("sha256").textContent = CONFIG.sha256;
+document.getElementById("notas").textContent = CONFIG.notas;
+document.querySelectorAll(".versao-txt").forEach(e => e.textContent = CONFIG.versao);
+if (!CONFIG.apkUrl.startsWith("__")) {
+  const btn=document.getElementById("btn-download"); btn.href=CONFIG.apkUrl; btn.textContent="⬇ Baixar para Android";
+} else {
+  const b = document.getElementById("btn-download");
+  b.textContent = "Download em breve";
+  b.removeAttribute("href");
+}
+</script>
+</body>
+</html>
