@@ -1,5 +1,9 @@
 # Rarideck — histórico de versões
 
+## 1.71 — 11 de dezembro de 2026
+Coleção responsiva com folhas 6/9/12 e 36 espaços grátis; gráfico diário da coleção e de cada carta; novos estilos Mar Profundo, Jardim Sakura e Ouro Negro; convite com link de download e +18 espaços por amigo novo (até 5); molduras, reverse metalizado, holo de Energia/Treinador e boas-vindas refinados. Sem anúncios.
+SHA-256: `fabdc46848bd176db65eb4ff053ae0a2c99f08f77ffa5dd1535df2e3729dde0d`
+
 ## 1.58 — 10 de dezembro de 2026
 Novo visual profissional: temas refinados, hierarquia e estados mais claros.
 SHA-256: `01e79e9d95c5b32ab8067f37a2d8ad865c57e416914aa1f4d119d178dd822672`

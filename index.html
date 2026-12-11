@@ -63,8 +63,8 @@ a{color:var(--azul)}
     <p class="meta">O Rarideck é o novo nome do app antes chamado Meu Fichário — mesma conta, mesma coleção, atualização por cima.</p>
     <!-- CONFIGURÁVEL: troque o href pelo link oficial do APK (GitHub Releases) a cada versão.
          Use o script atualizar-versao.py para não esquecer nenhum campo. -->
-    <a class="baixar" id="btn-download" href="https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.67/Rarideck-v1.67.apk">⬇ Baixar para Android</a>
-    <p class="meta">Versão <span id="versao">1.67</span> · <span id="tamanho">20,9 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
+    <a class="baixar" id="btn-download" href="https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.71/Rarideck-v1.71.apk">⬇ Baixar para Android</a>
+    <p class="meta">Versão <span id="versao">1.71</span> · <span id="tamanho">21,0 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
   </div>
 
   <section>
@@ -83,16 +83,16 @@ a{color:var(--azul)}
     <h2>Como instalar</h2>
     <ol>
       <li>Toque em <b>Baixar para Android</b> nesta página.</li>
-      <li>Abra o arquivo baixado (<code>Rarideck-v<span class="versao-txt">1.67</span>.apk</code>).</li>
+      <li>Abra o arquivo baixado (<code>Rarideck-v<span class="versao-txt">1.71</span>.apk</code>).</li>
       <li>Se o Android pedir, permita <b>instalar apps do navegador</b> (Configurações → Apps → Acesso especial → Instalar apps desconhecidos). Isso é normal para apps fora da Play Store.</li>
       <li>Toque em <b>Instalar</b>. Para atualizar depois, é só instalar a versão nova por cima — sua coleção e seu login ficam.</li>
     </ol>
-    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">e8f20d0855fd307008d4c2e99b4a8f53473dfd799eec4b5875b5769df07b729d</code></p>
+    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">fabdc46848bd176db65eb4ff053ae0a2c99f08f77ffa5dd1535df2e3729dde0d</code></p>
   </section>
 
   <section>
     <h2>Novidades desta versão</h2>
-    <p id="notas">Molduras de avatar/logo corrigidas, reverse mais escuro e metálico, detalhe sem scroll, bolinho 3D volta na carta atual, Suporte/Sobre completos, barra da Coleção enxuta e novo tema Retrô Pixel (Claro e Escuro seguem).</p>
+    <p id="notas">Coleção responsiva com folhas 6/9/12 e 36 espaços grátis; gráfico diário da coleção e de cada carta; novos estilos Mar Profundo, Jardim Sakura e Ouro Negro; convite com link de download e +18 espaços por amigo novo (até 5); molduras, reverse metalizado, holo de Energia/Treinador e boas-vindas refinados. Sem anúncios.</p>
     <p><a href="CHANGELOG.md">Histórico de versões</a></p>
   </section>
 
@@ -113,11 +113,11 @@ a{color:var(--azul)}
 <script>
 // ===== CONFIG DA VERSÃO (atualizar a cada release — ver ROTEIRO_ATUALIZACAO.md) =====
 const CONFIG = {
-  versao: "1.67",
-  apkUrl: "https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.67/Rarideck-v1.67.apk",
-  tamanho: "20,9 MB",
-  sha256: "e8f20d0855fd307008d4c2e99b4a8f53473dfd799eec4b5875b5769df07b729d",
-  notas: "Molduras de avatar/logo corrigidas, reverse mais escuro e metálico, detalhe sem scroll, bolinho 3D volta na carta atual, Suporte/Sobre completos, barra da Coleção enxuta e novo tema Retrô Pixel (Claro e Escuro seguem)."
+  versao: "1.71",
+  apkUrl: "https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.71/Rarideck-v1.71.apk",
+  tamanho: "21,0 MB",
+  sha256: "fabdc46848bd176db65eb4ff053ae0a2c99f08f77ffa5dd1535df2e3729dde0d",
+  notas: "Coleção responsiva com folhas 6/9/12 e 36 espaços grátis; gráfico diário da coleção e de cada carta; novos estilos Mar Profundo, Jardim Sakura e Ouro Negro; convite com link de download e +18 espaços por amigo novo (até 5); molduras, reverse metalizado, holo de Energia/Treinador e boas-vindas refinados. Sem anúncios."
 };
 document.getElementById("versao").textContent = CONFIG.versao;
 document.getElementById("tamanho").textContent = CONFIG.tamanho;
