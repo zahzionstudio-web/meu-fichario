@@ -63,8 +63,8 @@ a{color:var(--azul)}
     <p class="meta">O Rarideck é o novo nome do app antes chamado Meu Fichário — mesma conta, mesma coleção, atualização por cima.</p>
     <!-- CONFIGURÁVEL: troque o href pelo link oficial do APK (GitHub Releases) a cada versão.
          Use o script atualizar-versao.py para não esquecer nenhum campo. -->
-    <a class="baixar" id="btn-download" href="https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.72/Rarideck-v1.72.apk">⬇ Baixar para Android</a>
-    <p class="meta">Versão <span id="versao">1.72</span> · <span id="tamanho">21,0 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
+    <a class="baixar" id="btn-download" href="https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.73/Rarideck-v1.73.apk">⬇ Baixar para Android</a>
+    <p class="meta">Versão <span id="versao">1.73</span> · <span id="tamanho">21,0 MB</span> · Android 8.0 ou mais novo · gratuito, sem anúncios</p>
   </div>
 
   <section>
@@ -83,16 +83,16 @@ a{color:var(--azul)}
     <h2>Como instalar</h2>
     <ol>
       <li>Toque em <b>Baixar para Android</b> nesta página.</li>
-      <li>Abra o arquivo baixado (<code>Rarideck-v<span class="versao-txt">1.72</span>.apk</code>).</li>
+      <li>Abra o arquivo baixado (<code>Rarideck-v<span class="versao-txt">1.73</span>.apk</code>).</li>
       <li>Se o Android pedir, permita <b>instalar apps do navegador</b> (Configurações → Apps → Acesso especial → Instalar apps desconhecidos). Isso é normal para apps fora da Play Store.</li>
       <li>Toque em <b>Instalar</b>. Para atualizar depois, é só instalar a versão nova por cima — sua coleção e seu login ficam.</li>
     </ol>
-    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">467ede87fbaacdfc1212876552415992f8fa41e9c6da89720aed31ec49bd4f2c</code></p>
+    <p>Baixe <b>somente</b> desta página oficial. Conferência do arquivo (SHA-256):<br><code id="sha256">5b3616b10f632a298984e5d0a5f2ce7dd442091029849e9c5b7c3536583c22b7</code></p>
   </section>
 
   <section>
     <h2>Novidades desta versão</h2>
-    <p id="notas">Amigos com a lista em primeiro e menu; Atualizar como seta redonda; símbolo do Google em gradiente com a abertura do G; Espaço do fichário na Coleção; Adquiridos em primeiro nos estilos. Sem anúncios.</p>
+    <p id="notas">Catálogo de estilos: 8 estilos novos e únicos (Aurora Boreal, Pôr do Sol no Campo, Floresta Encantada, Vulcão, Deserto Dourado, Recife de Coral, Montanha Nevada e Biblioteca Mágica), cada um R$ 1,99, com arte e sons próprios; estilos antigos enriquecidos; scroll da aba Estilo não sobe mais ao trocar de sub-aba; símbolo do Google oficial no login; cabeçalho de Amigos com Atualizar redondo e menu de 3 pontos visíveis. Sem anúncios.</p>
     <p><a href="CHANGELOG.md">Histórico de versões</a></p>
   </section>
 
@@ -113,11 +113,11 @@ a{color:var(--azul)}
 <script>
 // ===== CONFIG DA VERSÃO (atualizar a cada release — ver ROTEIRO_ATUALIZACAO.md) =====
 const CONFIG = {
-  versao: "1.72",
-  apkUrl: "https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.72/Rarideck-v1.72.apk",
+  versao: "1.73",
+  apkUrl: "https://github.com/zahzionstudio-web/meu-fichario/releases/download/v1.73/Rarideck-v1.73.apk",
   tamanho: "21,0 MB",
-  sha256: "467ede87fbaacdfc1212876552415992f8fa41e9c6da89720aed31ec49bd4f2c",
-  notas: "Amigos com a lista em primeiro e menu; Atualizar como seta redonda; símbolo do Google em gradiente com a abertura do G; Espaço do fichário na Coleção; Adquiridos em primeiro nos estilos. Sem anúncios."
+  sha256: "5b3616b10f632a298984e5d0a5f2ce7dd442091029849e9c5b7c3536583c22b7",
+  notas: "Catálogo de estilos: 8 estilos novos e únicos (Aurora Boreal, Pôr do Sol no Campo, Floresta Encantada, Vulcão, Deserto Dourado, Recife de Coral, Montanha Nevada e Biblioteca Mágica), cada um R$ 1,99, com arte e sons próprios; estilos antigos enriquecidos; scroll da aba Estilo não sobe mais ao trocar de sub-aba; símbolo do Google oficial no login; cabeçalho de Amigos com Atualizar redondo e menu de 3 pontos visíveis. Sem anúncios."
 };
 document.getElementById("versao").textContent = CONFIG.versao;
 document.getElementById("tamanho").textContent = CONFIG.tamanho;

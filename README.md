@@ -9,7 +9,7 @@ Aqui ficam a página oficial de download e os APKs publicados em *Releases*.
 - Página oficial: `__URL_PAGINA__` (Cloudflare Pages)
 - APK mais recente: aba **Releases** deste repositório
   (`Rarideck-vX.YZ.apk`, sempre com a versão no nome)
-- Versão atual: **1.72** · SHA-256: `467ede87fbaacdfc1212876552415992f8fa41e9c6da89720aed31ec49bd4f2c`
+- Versão atual: **1.73** · SHA-256: `5b3616b10f632a298984e5d0a5f2ce7dd442091029849e9c5b7c3536583c22b7`
 
 ## Instalar (Android)
 

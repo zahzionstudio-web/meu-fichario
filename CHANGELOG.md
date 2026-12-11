@@ -1,5 +1,10 @@
 # Rarideck — histórico de versões
 
+## 1.73 — 11 de dezembro de 2026
+Catálogo de estilos: 8 estilos novos e únicos (Aurora Boreal, Pôr do Sol no Campo, Floresta Encantada, Vulcão, Deserto Dourado, Recife de Coral, Montanha Nevada e Biblioteca Mágica), cada um R$ 1,99, com arte e sons próprios; estilos antigos enriquecidos; scroll da aba Estilo não sobe mais ao trocar de sub-aba; símbolo do Google oficial no login; cabeçalho de Amigos com Atualizar redondo e menu de 3 pontos visíveis. Sem anúncios.
+SHA-256: `5b3616b10f632a298984e5d0a5f2ce7dd442091029849e9c5b7c3536583c22b7`
+
+
 ## 1.72 — 11 de dezembro de 2026
 Amigos com a lista em primeiro e menu; Atualizar como seta redonda; símbolo do Google em gradiente com a abertura do G; Espaço do fichário na Coleção; Adquiridos em primeiro nos estilos. Sem anúncios.
 SHA-256: `467ede87fbaacdfc1212876552415992f8fa41e9c6da89720aed31ec49bd4f2c`
